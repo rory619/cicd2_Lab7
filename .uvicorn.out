@@ -1,0 +1,78 @@
+INFO:     Will watch for changes in these directories: ['/workspaces/cicd2_Lab7']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [22547] using StatReload
+INFO:     Started server process [22572]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     51.182.115.165:0 - "GET / HTTP/1.1" 404 Not Found
+INFO:     51.182.115.165:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     51.182.115.165:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     51.182.115.165:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     51.182.115.165:0 - "POST /order HTTP/1.1" 200 OK
+INFO:     51.182.115.165:0 - "POST /order HTTP/1.1" 200 OK
+INFO:     51.182.115.165:0 - "POST /order HTTP/1.1" 200 OK
+INFO:     51.182.115.165:0 - "POST /order HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22572]
+INFO:     Started server process [31506]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31506]
+INFO:     Started server process [31628]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31628]
+INFO:     Started server process [31661]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31661]
+INFO:     Started server process [31670]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31670]
+INFO:     Started server process [31716]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/order_worker.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31716]
+INFO:     Started server process [32388]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/payment_worker.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32388]
+INFO:     Started server process [32668]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/main_topic.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32668]
+INFO:     Started server process [32898]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
